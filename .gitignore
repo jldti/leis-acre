@@ -1,0 +1,6 @@
+site/
+legis-raw/
+legis-md/
+__pycache__/
+*.pyc
+.venv/

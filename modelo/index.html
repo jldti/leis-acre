@@ -1,0 +1,39 @@
+{{CABECA}}
+<main>
+  <section class="heroi">
+    <h1>Leis do Acre</h1>
+    <p>Constituição, leis e resoluções do Estado do Acre e leis municipais de Rio Branco e Acrelândia, em texto, com busca, inclusive dentro do texto integral.</p>
+    <p class="cobertura"><b>Cobertura:</b> leis estaduais de 1963 a 2009 (a Constituição está atualizada até a EC 76/2024). As leis estaduais a partir de 2010 ainda não estão aqui: consulte <a href="https://www.legis.ac.gov.br" rel="noopener" target="_blank">legis.ac.gov.br</a>. <a href="sobre.html">Detalhes</a></p>
+  </section>
+
+  <section class="painel">
+    <form class="caixa" id="form" role="search" onsubmit="return false">
+      <div class="campo-busca">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" placeholder="Ex.: pesca, defeso, 2151, servidor público…" aria-label="Buscar leis">
+      </div>
+      <div class="filtros">
+        <div class="chips" role="group" aria-label="Esfera" id="esferas">
+          <button type="button" class="chip" data-esfera="" aria-pressed="true">Todas</button>
+          <button type="button" class="chip" data-esfera="Estadual" aria-pressed="false">Estado do Acre</button>
+          <button type="button" class="chip" data-esfera="Rio Branco" aria-pressed="false">Rio Branco</button>
+          <button type="button" class="chip" data-esfera="Acrelândia" aria-pressed="false">Acrelândia</button>
+        </div>
+        <label>Tipo <select id="tipo"><option value="">Todos</option></select></label>
+        <label>De <input id="de" type="number" min="1900" max="2100" inputmode="numeric" placeholder="ano"></label>
+        <label>até <input id="ate" type="number" min="1900" max="2100" inputmode="numeric" placeholder="ano"></label>
+      </div>
+      <div class="integral">
+        <label><input type="checkbox" id="integral"> Buscar também dentro do texto integral</label>
+        <span class="estado" id="estado-integral">baixa ~4 MB uma vez</span>
+        <button type="button" class="limpar" id="limpar">Limpar filtros</button>
+      </div>
+    </form>
+  </section>
+
+  <p class="resumo" id="resumo" aria-live="polite">Carregando o acervo…</p>
+  <section class="lista" id="lista"></section>
+  <div style="max-width:1040px;margin:0 auto;padding:0 16px 24px"><button class="mais" id="mais" hidden>Mostrar mais</button></div>
+</main>
+<script src="busca.js"></script>
+{{RODAPE}}
